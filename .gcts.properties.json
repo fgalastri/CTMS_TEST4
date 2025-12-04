@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "ZTEST4",
   "repositoryLayout": {
+    "fingerprintSeckey": "/BYOG/FPRINT_RT/467BE3C8EB251FD0B49586EA5544CA52_0",
     "format": "json",
     "formatVersion": "6",
     "keepClient": "false",
