@@ -1,0 +1,46 @@
+{
+ "fingerprints":
+ [
+  {
+   "name":"CINC ZCL_TEST4=====================CCAU.abap",
+   "fingerprint":"sOLSLHikVXU+q2a+QiBB3Ky8+dnJWqPGXd5YsBeKjYU9zxU7/+WwWd+EN2dReylYm8sLCMV5PzUp/iJ7USKDsg=="
+  },
+  {
+   "name":"CINC ZCL_TEST4=====================CCDEF.abap",
+   "fingerprint":"+Xvd85/63j1boD0zCwlU6G5AZ/e8g8TaX8EhRl4h0rDGHypyUAQbzNy9U/hPSoLLQdTsyfSMXMN+D3CAm7T3Uw=="
+  },
+  {
+   "name":"CINC ZCL_TEST4=====================CCIMP.abap",
+   "fingerprint":"BEbXNpfrqb6RlFYgkvq7cBirYi+SB1x2XP7mgk6KUPYhUL5crqVW2h1Y+VYq+0v9qhjEEbb9xyvRkd2Pv85iDw=="
+  },
+  {
+   "name":"CINC ZCL_TEST4=====================CCMAC.abap",
+   "fingerprint":"TpG37kdIHrMa72LENzjaNnhi+E1mZyTr6YkpiZCTkPXIG96X0B0sFqMvFkOzofQLPAMtuJ90bqCbDRC+izDDiA=="
+  },
+  {
+   "name":"CLAS ZCL_TEST4.asx.json",
+   "fingerprint":"s/ypo3t7tY4CvS9F8KPbjsQ4MZZG1i0Tl0Eh8pWULhClgZ5brJyVqwEJpuX+eg66LEkXpaopM4wuchtugvS6Fg=="
+  },
+  {
+   "name":"CLSD ZCL_TEST4.abap",
+   "fingerprint":"9EpRltgyzKVlXEcGmLxagwtxW8cSFiw/wV0Z6Tr4f6tXt1vFh31bHrualYdNLbU/zwnmQpvNEcKmdpTFi9zDEg=="
+  },
+  {
+   "name":"CPRI ZCL_TEST4.abap",
+   "fingerprint":"gCWWjZnllUX0UwudWm7l6lmhSErdpdSMg64n4c4i5aA5mTr/R5FZc4sdqzcd558Ixn5Paqcmqhodjwy7rfsAoQ=="
+  },
+  {
+   "name":"CPRO ZCL_TEST4.abap",
+   "fingerprint":"rk+iJjUQ3rSqA43XFbcRiI0oMd6eh4cx0D2aTXxiM1FJZKebwsY1PXL2Ll+A6zUJHvMTGLaRIdkSSQeQpxwmKw=="
+  },
+  {
+   "name":"CPUB ZCL_TEST4.abap",
+   "fingerprint":"Du0XNa4HSTENLf+PijwVzyOXlXYxqKxBDKwNP3XqL0tuZpP3y3SNuWspE9U9Sim36RyRA01rDZCLp9lyZT33ZQ=="
+  },
+  {
+   "name":"REPS ZCL_TEST4=====================CT.abap",
+   "fingerprint":"lRtwEbIXwCPefimAOjf0pzc2fvKfoR3tcksMzrgAfKgH9TP4LE8UgHDXMpO/1DxWDrM21ycwiSbL6H/DsghYPA=="
+  }
+ ],
+ "fingerprintAll":"l2C8rqlergUnhGPYrGyF5HfZDZxCiZl5NaZC1csyPKRpwL8WnD8cYM2DKFPXoR0S7Ncj7fji+J8gtaKGV7FDgQ=="
+}
